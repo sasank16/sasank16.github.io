@@ -216,17 +216,23 @@
           </div>
 
           <!-- Social Links -->
-          <div class="pt-3 flex items-center justify-center lg:justify-start space-x-3 text-slate-500 dark:text-slate-400">
-            <a href="https://github.com/sasank16" target="_blank" aria-label="GitHub" class="p-3 rounded-xl glass-card hover:text-blue-500 hover:scale-110 transition-all">
+          <div class="pt-3 flex flex-wrap items-center justify-center lg:justify-start gap-3 text-slate-500 dark:text-slate-400">
+            <a href="https://github.com/sasank16" target="_blank" aria-label="GitHub" title="GitHub" class="w-11 h-11 rounded-xl glass-card flex items-center justify-center hover:text-blue-500 hover:scale-110 transition-all">
               <i class="fa-brands fa-github text-lg"></i>
             </a>
-            <a href="https://www.linkedin.com/in/naga-venkata-sai-sasank-kancharla/" target="_blank" aria-label="LinkedIn" class="p-3 rounded-xl glass-card hover:text-blue-500 hover:scale-110 transition-all">
+            <a href="https://www.linkedin.com/in/naga-venkata-sai-sasank-kancharla/" target="_blank" aria-label="LinkedIn" title="LinkedIn" class="w-11 h-11 rounded-xl glass-card flex items-center justify-center hover:text-blue-500 hover:scale-110 transition-all">
               <i class="fa-brands fa-linkedin text-lg"></i>
             </a>
-            <a href="https://leetcode.com/u/KNV_SAI_SASANK/" target="_blank" aria-label="LeetCode" class="p-3 rounded-xl glass-card hover:text-amber-500 hover:scale-110 transition-all">
+            <a href="https://leetcode.com/u/KNV_SAI_SASANK/" target="_blank" aria-label="LeetCode" title="LeetCode" class="w-11 h-11 rounded-xl glass-card flex items-center justify-center hover:text-amber-500 hover:scale-110 transition-all">
               <i class="fa-solid fa-code text-lg"></i>
             </a>
-            <a href="mailto:nvsaisasank@gmail.com" aria-label="Email" class="p-3 rounded-xl glass-card hover:text-red-500 hover:scale-110 transition-all">
+            <a href="https://www.geeksforgeeks.org/profile/nvsais9gap?tab=activity" target="_blank" aria-label="GeeksforGeeks" title="GeeksforGeeks" class="w-11 h-11 rounded-xl glass-card flex items-center justify-center hover:text-emerald-500 hover:scale-110 transition-all">
+              <span class="font-mono font-extrabold text-xs tracking-tighter">GFG</span>
+            </a>
+            <a href="https://www.naukri.com/code360/profile/f7c4b4a5-13b4-4d0f-8557-b92f82a49552" target="_blank" aria-label="Code360" title="Code360" class="w-11 h-11 rounded-xl glass-card flex items-center justify-center hover:text-orange-500 hover:scale-110 transition-all">
+              <i class="fa-solid fa-terminal text-base"></i>
+            </a>
+            <a href="mailto:nvsaisasank@gmail.com" aria-label="Email" title="Email" class="w-11 h-11 rounded-xl glass-card flex items-center justify-center hover:text-red-500 hover:scale-110 transition-all">
               <i class="fa-solid fa-envelope text-lg"></i>
             </a>
           </div>
@@ -908,10 +914,10 @@
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="flex flex-wrap justify-center gap-6">
 
         <!-- LeetCode -->
-        <a href="https://leetcode.com/u/KNV_SAI_SASANK/" target="_blank" class="glass-card rounded-2xl p-6 block hover:-translate-y-1 transition-all group">
+        <a href="https://leetcode.com/u/KNV_SAI_SASANK/" target="_blank" class="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] glass-card rounded-2xl p-6 block hover:-translate-y-1 transition-all group">
           <div class="flex items-center justify-between mb-4">
             <div class="w-12 h-12 rounded-xl bg-amber-100 dark:bg-amber-950/60 text-amber-500 flex items-center justify-center text-2xl font-bold">
               <i class="fa-solid fa-code"></i>
@@ -929,8 +935,46 @@
           </div>
         </a>
 
+        <!-- GeeksforGeeks -->
+        <a href="https://www.geeksforgeeks.org/profile/nvsais9gap?tab=activity" target="_blank" class="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] glass-card rounded-2xl p-6 block hover:-translate-y-1 transition-all group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-lg font-mono font-extrabold">
+              GFG
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square text-slate-400 group-hover:text-emerald-500 transition-colors"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white">GeeksforGeeks</h3>
+          <p class="text-xs font-mono text-slate-500 mt-0.5">@nvsais9gap</p>
+          <p class="text-xs text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
+            Regular problem solver practicing Data Structures, Algorithms, and technical interview preparation.
+          </p>
+          <div class="mt-4 pt-3 border-t border-slate-200 dark:border-slate-800 text-xs font-semibold text-emerald-600 dark:text-emerald-400 flex items-center space-x-1">
+            <span>Open GFG Profile</span>
+            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </div>
+        </a>
+
+        <!-- Code360 -->
+        <a href="https://www.naukri.com/code360/profile/f7c4b4a5-13b4-4d0f-8557-b92f82a49552" target="_blank" class="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] glass-card rounded-2xl p-6 block hover:-translate-y-1 transition-all group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-orange-100 dark:bg-orange-950/60 text-orange-600 dark:text-orange-400 flex items-center justify-center text-2xl font-bold">
+              <i class="fa-solid fa-terminal"></i>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square text-slate-400 group-hover:text-orange-500 transition-colors"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white">Code360</h3>
+          <p class="text-xs font-mono text-slate-500 mt-0.5">Naukri Code360 (Coding Ninjas)</p>
+          <p class="text-xs text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
+            Practicing structured DSA sheets, coding challenges, and core computer science fundamentals.
+          </p>
+          <div class="mt-4 pt-3 border-t border-slate-200 dark:border-slate-800 text-xs font-semibold text-orange-600 dark:text-orange-400 flex items-center space-x-1">
+            <span>Open Code360 Profile</span>
+            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </div>
+        </a>
+
         <!-- GitHub -->
-        <a href="https://github.com/sasank16" target="_blank" class="glass-card rounded-2xl p-6 block hover:-translate-y-1 transition-all group">
+        <a href="https://github.com/sasank16" target="_blank" class="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] glass-card rounded-2xl p-6 block hover:-translate-y-1 transition-all group">
           <div class="flex items-center justify-between mb-4">
             <div class="w-12 h-12 rounded-xl bg-slate-900 text-white dark:bg-slate-800 flex items-center justify-center text-2xl font-bold">
               <i class="fa-brands fa-github"></i>
@@ -949,7 +993,7 @@
         </a>
 
         <!-- LinkedIn -->
-        <a href="https://www.linkedin.com/in/naga-venkata-sai-sasank-kancharla/" target="_blank" class="glass-card rounded-2xl p-6 block hover:-translate-y-1 transition-all group">
+        <a href="https://www.linkedin.com/in/naga-venkata-sai-sasank-kancharla/" target="_blank" class="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] glass-card rounded-2xl p-6 block hover:-translate-y-1 transition-all group">
           <div class="flex items-center justify-between mb-4">
             <div class="w-12 h-12 rounded-xl bg-blue-100 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center text-2xl font-bold">
               <i class="fa-brands fa-linkedin-in"></i>
@@ -1038,12 +1082,14 @@
   <footer class="border-t border-slate-200 dark:border-slate-800 py-10 text-center text-xs text-slate-500 dark:text-slate-400 relative z-10">
     <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
       <p>© 2026 Kancharla Naga Venkata Sai Sasank • Allavaram, Konaseema, AP</p>
-      <div class="flex items-center space-x-6">
+      <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
         <a href="#home" class="hover:text-blue-500">Back to Top ↑</a>
         <a href="resume.pdf" target="_blank" class="hover:text-blue-500">View Resume</a>
         <a href="resume.pdf" target="_blank" download="Kancharla_Naga_Venkata_Sai_Sasank_Resume.pdf" class="hover:text-blue-500">Download PDF</a>
         <a href="https://github.com/sasank16" target="_blank" class="hover:text-blue-500">GitHub</a>
         <a href="https://leetcode.com/u/KNV_SAI_SASANK/" target="_blank" class="hover:text-blue-500">LeetCode</a>
+        <a href="https://www.geeksforgeeks.org/profile/nvsais9gap?tab=activity" target="_blank" class="hover:text-blue-500">GeeksforGeeks</a>
+        <a href="https://www.naukri.com/code360/profile/f7c4b4a5-13b4-4d0f-8557-b92f82a49552" target="_blank" class="hover:text-blue-500">Code360</a>
       </div>
     </div>
   </footer>
